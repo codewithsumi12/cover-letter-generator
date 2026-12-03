@@ -13,7 +13,7 @@ Before generating a letter, open `app.js` and paste your own Gemini API key in t
 - HTML
 - CSS
 - JavaScript (no frameworks)
-- Google Gemini API (model: gemini-2.0-flash)
+- Google Gemini API (model: gemini-3.5-flash-lite)
 - localStorage (for the history feature)
 
 ## Features
@@ -28,7 +28,7 @@ Before generating a letter, open `app.js` and paste your own Gemini API key in t
 
 ## API Used
 
-Google Gemini API — `POST https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent`
+Google Gemini API — `POST https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent`
 
 ## Challenges Faced
 

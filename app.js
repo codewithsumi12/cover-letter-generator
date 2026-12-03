@@ -3,8 +3,8 @@
 // letter using the Google Gemini API. Simple JavaScript only.
 
 // Paste your own Gemini API key here (get it free from Google AI Studio)
-var API_KEY = "YOUR_API_KEY";
-var API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key=" + API_KEY;
+var API_KEY = "AQ.Ab8RN6Jso88U9RoVAupDRfDyjNO99CmwR5YnOTv6Gei2K-210A";
+var API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=" + API_KEY;
 
 // take all the elements from the page
 var letterForm = document.getElementById("letterForm");
