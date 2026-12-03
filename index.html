@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Cover Letter Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>AI Cover Letter Generator</h1>
+    <p class="subtitle">Fill your details and paste the job description. The letter will be generated using the Google Gemini API.</p>
+
+    <form id="letterForm">
+      <label for="fullName">Full Name</label>
+      <input type="text" id="fullName" placeholder="e.g. Suman Kumar Paswan">
+
+      <label for="jobTitle">Job Title</label>
+      <input type="text" id="jobTitle" placeholder="e.g. Frontend Developer Intern">
+
+      <label for="companyName">Company Name</label>
+      <input type="text" id="companyName" placeholder="e.g. ABC Technologies">
+
+      <label for="skills">Skills</label>
+      <textarea id="skills" rows="3" placeholder="e.g. HTML, CSS, JavaScript, Git"></textarea>
+
+      <label for="jobDescription">Job Description</label>
+      <textarea id="jobDescription" rows="6" maxlength="1000" placeholder="Paste the job description here"></textarea>
+      <p id="charCount">0/1000 characters</p>
+
+      <button type="submit" id="generateBtn">Generate Cover Letter</button>
+    </form>
+
+    <p id="errorMessage"></p>
+
+    <h2>Your Cover Letter</h2>
+    <div id="letterOutput">Your generated cover letter will appear here.</div>
+
+    <div class="button-row">
+      <button id="copyBtn">Copy to Clipboard</button>
+      <button id="downloadBtn">Download as .txt</button>
+    </div>
+
+    <h2>History</h2>
+    <ul id="historyList"></ul>
+    <button id="clearHistoryBtn">Clear History</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
