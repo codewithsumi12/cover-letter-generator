@@ -3,7 +3,7 @@
 // letter using the Google Gemini API. Simple JavaScript only.
 
 // Paste your own Gemini API key here (get it free from Google AI Studio)
-var API_KEY = "AQ.Ab8RN6JszMEjv2ZNXAJSPrFfY55F8D4xwd9jSQu3hgma85tlqQ";
+var API_KEY = "AQ.Ab8RN6J5hcpa4HF1qtVQqG_kUMMoz0tW8r1zEd1Yes_iW_DbRg";
 var API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-3.5-flash-lite:generateContent?key=" + API_KEY;
 
 // take all the elements from the page
